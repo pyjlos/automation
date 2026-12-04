@@ -1,0 +1,18 @@
+[project]
+name = "rss-discord"
+version = "0.1.0"
+requires-python = ">=3.15"
+dependencies = [
+    "feedparser",
+]
+
+[dependency-groups]
+dev = [
+    "pytest",
+]
+
+[tool.pytest.ini_options]
+pythonpath = ["."]
+
+[tool.uv]
+package = false
