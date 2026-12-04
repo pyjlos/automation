@@ -1,0 +1,14 @@
+[
+  {
+    "name": "Netflix Tech Blog",
+    "feed_url": "https://netflixtechblog.com/feed"
+  },
+  {
+    "name": "Discord Blog",
+    "feed_url": "https://discord.com/blog/rss.xml"
+  },
+  {
+    "name": "AWS Architecture Blog",
+    "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  }
+]
