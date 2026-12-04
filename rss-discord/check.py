@@ -66,7 +66,10 @@ def post_to_discord(webhook_url: str, feed_name: str, entry: dict) -> None:
     request = urllib.request.Request(
         webhook_url,
         data=payload,
-        headers={"Content-Type": "application/json"},
+        headers={
+            "Content-Type": "application/json",
+            "User-Agent": "rss-discord-bot/1.0 (+https://github.com/pyjlos/automation)",
+        },
         method="POST",
     )
     with urllib.request.urlopen(request, timeout=30) as response:
@@ -97,12 +100,25 @@ def process_feed(feed: dict, seen: dict[str, list[str]], webhook_url: str) -> bo
         try:
             post_to_discord(webhook_url, name, entry)
         except urllib.error.URLError as exc:
-            logger.error("failed to post entry %r for feed %r: %s", entry.get("link"), name, exc)
+            if isinstance(exc, urllib.error.HTTPError):
+                try:
+                    body = exc.read().decode("utf-8", errors="replace")[:200]
+                except Exception:
+                    body = "<unreadable response body>"
+                logger.error(
+                    "failed to post entry %r for feed %r: %s (body: %s)",
+                    entry.get("link"),
+                    name,
+                    exc,
+                    body,
+                )
+            else:
+                logger.error("failed to post entry %r for feed %r: %s", entry.get("link"), name, exc)
             continue
         seen_ids.add(entry_id(entry))
 
     if new_entries:
-        seen[name] = sorted(seen_ids | {entry_id(entry) for entry in entries})
+        seen[name] = sorted(seen_ids)
         return True
 
     return False
