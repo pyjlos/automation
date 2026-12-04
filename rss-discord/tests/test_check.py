@@ -1,9 +1,4 @@
-import sys
-from pathlib import Path
-
-sys.path.insert(0, str(Path(__file__).resolve().parents[1]))
-
-from check import diff_new_entries  # noqa: E402
+from check import diff_new_entries
 
 
 def test_no_new_entries_when_all_seen():
