@@ -10,5 +10,37 @@
   {
     "name": "AWS Architecture Blog",
     "feed_url": "https://aws.amazon.com/blogs/architecture/feed/"
+  },
+  {
+    "name": "Stripe Blog",
+    "feed_url": "https://stripe.com/blog/feed.rss"
+  },
+  {
+    "name": "Airbnb Tech Blog",
+    "feed_url": "https://medium.com/feed/airbnb-engineering"
+  },
+  {
+    "name": "Cloudflare Blog",
+    "feed_url": "https://blog.cloudflare.com/rss/"
+  },
+  {
+    "name": "HashiCorp Blog",
+    "feed_url": "https://www.hashicorp.com/blog/feed.xml"
+  },
+  {
+    "name": "Spotify Engineering",
+    "feed_url": "https://engineering.atspotify.com/feed/"
+  },
+  {
+    "name": "Datadog Engineering Blog",
+    "feed_url": "https://www.datadoghq.com/blog/engineering/index.xml"
+  },
+  {
+    "name": "OpenAI News",
+    "feed_url": "https://openai.com/news/rss.xml"
+  },
+  {
+    "name": "Simon Willison's Weblog",
+    "feed_url": "https://simonwillison.net/atom/everything/"
   }
 ]
