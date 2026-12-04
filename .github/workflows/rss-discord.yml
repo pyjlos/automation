@@ -22,14 +22,14 @@ jobs:
         run: uv python install 3.15
 
       - name: Install dependencies
-        run: |
-          uv venv --python 3.15
-          uv pip install -r rss-discord/requirements.txt
+        run: uv sync --locked
+        working-directory: rss-discord
 
       - name: Check feeds and post new entries
         env:
           DISCORD_WEBHOOK_URL: ${{ secrets.DISCORD_WEBHOOK_URL }}
-        run: uv run python rss-discord/check.py
+        run: uv run python check.py
+        working-directory: rss-discord
 
       - name: Commit updated seen.json
         run: |
