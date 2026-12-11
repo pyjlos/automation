@@ -65,6 +65,7 @@
     "01M9BK9W2RGC17Z6C4JKS91HRZ",
     "01M9E1GQ89DDRC93M5F61XSVZG",
     "01M9E8ZHG901ABAC66BX8J1QTE",
+    "01M9EA2X45CQ4D8QQMSFJHDW67",
     "01M9G236PV6Z0GYDH07XCK7K84"
   ],
   "Datadog Engineering Blog": [
@@ -1781,6 +1782,7 @@
     "https://simonwillison.net/2026/Dec/10/donate/",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "https://simonwillison.net/2026/Dec/2/datasette/",
     "https://simonwillison.net/2026/Dec/3/creating-tables-and-data-entry/",
