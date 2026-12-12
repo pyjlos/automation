@@ -66,7 +66,8 @@
     "01M9E1GQ89DDRC93M5F61XSVZG",
     "01M9E8ZHG901ABAC66BX8J1QTE",
     "01M9EA2X45CQ4D8QQMSFJHDW67",
-    "01M9G236PV6Z0GYDH07XCK7K84"
+    "01M9G236PV6Z0GYDH07XCK7K84",
+    "01M9GSE1413AYYV812NYZTW6EC"
   ],
   "Datadog Engineering Blog": [
     "https://www.datadoghq.com/blog/engineering/ebpf-profiling-application-context/",
@@ -302,6 +303,7 @@
     "https://www.hashicorp.com/blog/why-is-consul-moving-to-post-quantum-tls-part-1-the-nsa-pqc-advisory-and-consul-2"
   ],
   "Netflix Tech Blog": [
+    "https://medium.com/p/28ba6b9b08f1",
     "https://medium.com/p/2e6b42810f49",
     "https://medium.com/p/421392cf5adf",
     "https://medium.com/p/6b0811a1c015",
@@ -363,6 +365,7 @@
     "https://openai.com/business/customer-stories/intuit",
     "https://openai.com/business/customer-stories/leave-a-nest",
     "https://openai.com/business/customer-stories/momentic",
+    "https://openai.com/business/customer-stories/mozilla-firefox-security",
     "https://openai.com/business/customer-stories/netomi-2026",
     "https://openai.com/business/customer-stories/perplexity-builds-and-secures-codex",
     "https://openai.com/business/customer-stories/pillsbury",
@@ -1081,6 +1084,7 @@
     "https://openai.com/index/introducing-gpt-6-1-sol",
     "https://openai.com/index/introducing-gpt-6-1-terra",
     "https://openai.com/index/introducing-gpt-6-2-astra-sol",
+    "https://openai.com/index/introducing-gpt-6-3-astra",
     "https://openai.com/index/introducing-gpt-6-cyber",
     "https://openai.com/index/introducing-gpt-6-sol-and-luna",
     "https://openai.com/index/introducing-gpt-live",
@@ -1782,6 +1786,9 @@
     "https://simonwillison.net/2026/Dec/10/donate/",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils-migrations/",
     "https://simonwillison.net/2026/Dec/10/sqlite-utils/",
+    "https://simonwillison.net/2026/Dec/11/adding-graphql-support-to-datasette/",
+    "https://simonwillison.net/2026/Dec/11/datasette-graphql/",
+    "https://simonwillison.net/2026/Dec/11/gpt-63-astra/",
     "https://simonwillison.net/2026/Dec/11/unpatched-critical-vulnerabilities-in-orjson/",
     "https://simonwillison.net/2026/Dec/2/datasette-charts/",
     "https://simonwillison.net/2026/Dec/2/datasette/",
